@@ -1,4 +1,4 @@
-December 7th, 2021
+December 8th, 2021
 
 Achay
 * Where you're at - 
@@ -13,18 +13,9 @@ Adrian
 
 
 Anna
-**Where you're at:**
-- Completed notes on the SDLC
-
-
-**Roadblocks:**
-- None.
-
-**Going forward:**
-- Need to research epics and user stories some more and complete notes on them.
-- Study Week 1 Study Guide and complement notes based on it.
-- Looking forward to learning about Project 0.
-
+* Where you're at -
+* Roadblocks - 
+* Going forward - 
 
 
 Clifford
@@ -33,11 +24,11 @@ Clifford
 * Going forward - 
 
 Jeffrey
-* Where you're at - Reviewing notes as we get them, filling out ADP documents when I have time.
-* Roadblocks - Don't yet have requirements for project 0 to work on. 
-* Going forward - Continue attending training, work on project 0 when I have more info on it. 
-
-Israel
 * Where you're at -
 * Roadblocks - 
 * Going forward - 
+
+Israel
+* Where you're at - Continue studying SDLC Concepts.
+* Roadblocks - Try to get used to Github, Discord, and Trailblazer.
+* Going forward - Continue studying week 1 concepts and practice Github, Discord, and Trailblazer.
