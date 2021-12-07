@@ -10,6 +10,7 @@ Achay
 - **Going forward:** 
     - complete setting up email and onboarding, start HTML/CSS notes
 
+***
 
 Adrian
 - **Where you're at:**
@@ -21,6 +22,7 @@ Adrian
 - **Going forward:**
     - continue studying study guide
 
+***
 
 Anna
 - **Where you're at:**
@@ -34,6 +36,7 @@ Anna
     - Study Week 1 Study Guide and complement notes based on it.
     - Looking forward to learning about Project 0.
 
+***
 
 Clifford
 - **Where you're at:**
@@ -57,6 +60,7 @@ Israel
 - **Going forward:**
     - Continue studying week 1 concepts and practice Github, Discord, and Trailblazer.
 
+***
 
 Jeffrey
 - **Where you're at:**
