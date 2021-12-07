@@ -1,9 +1,15 @@
 December 8th, 2021
 
 Achay
-* Where you're at - 
-* Roadblocks - 
-* Going forward - 
+- **Where you're at:**
+   - reviewing SDLC notes, finishing ADP onboarding
+
+
+- **Roadblocks:**
+    - need to establish Revature email; haven't gotten link yet
+
+- **Going forward:** 
+    - complete setting up email and onboarding, start HTML/CSS notes
 
 
 Adrian
