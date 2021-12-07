@@ -13,9 +13,18 @@ Adrian
 
 
 Anna
-* Where you're at -
-* Roadblocks - 
-* Going forward - 
+**Where you're at:**
+- Completed notes on the SDLC
+
+
+**Roadblocks:**
+- None.
+
+**Going forward:**
+- Need to research epics and user stories some more and complete notes on them.
+- Study Week 1 Study Guide and complement notes based on it.
+- Looking forward to learning about Project 0.
+
 
 
 Clifford
