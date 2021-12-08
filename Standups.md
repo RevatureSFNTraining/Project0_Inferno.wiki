@@ -73,6 +73,8 @@ Jeffrey
     - Continue attending training, work on project 0 when I have more info on it.
 
 
+***
+
 
 December 8th, 2021
 
