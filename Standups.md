@@ -72,3 +72,78 @@ Jeffrey
 - **Going forward:**
     - Continue attending training, work on project 0 when I have more info on it.
 
+
+
+December 8th, 2021
+
+Achay
+- **Where you're at:**
+   - working on JS, starting wireframe for project 0
+
+- **Roadblocks:**
+    - very little experience with JS, review CSS to get more comfortable with  flex box and grids
+
+- **Going forward:** 
+    - Need to pick a business for project 0, begin learning about LWCOSS 
+
+
+***
+
+Adrian
+- **Where you're at:**
+    - Brainstorm ideas for a business to use for project 0
+
+- **Roadblocks:**
+    - None to speak of
+
+- **Going forward:**
+    - Plan out the design of project 0 using wireframes as well as researching lightning web components 
+
+***
+
+Anna
+- **Where you're at:**
+   - Figuring out what business to model project 0 after
+
+- **Roadblocks:**
+    - Need to learn about LWC before putting anything together
+
+- **Going forward:**
+    - Plan on doing a rough web-outline on Photoshop
+
+***
+
+Clifford
+- **Where you're at:**
+    - Looking over website Wireframes and beginning initial designs for Project 0
+
+- **Roadblocks:**
+    - None at the moment
+
+- **Going forward:**
+    - Overview the Trailhead for LWC OSS
+
+***
+
+Israel
+- **Where you're at:**
+    - Continuing to review Week 1 material.
+
+- **Roadblocks:**
+    - Rusty on HTML and CSS. No experience with Javascript. Need  to review Github.
+
+- **Going forward:**
+    - Practice Github, HTML , CSS, and Javascript.
+
+***
+
+Jeffrey
+- **Where you're at:**
+    - Beginning work on Project 0 Part 1
+    - Working with javascript
+
+- **Roadblocks:**
+    - None
+
+- **Going forward:**
+    - Learn about Lightning Web Components Open Source
