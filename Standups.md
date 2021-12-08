@@ -112,6 +112,7 @@ Anna
 
 - **Going forward:**
     - Plan on doing a rough web-outline on Photoshop
+    - Do the trail on LWC
 
 ***
 
