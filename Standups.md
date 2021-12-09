@@ -150,3 +150,82 @@ Jeffrey
 
 - **Going forward:**
     - Learn about Lightning Web Components Open Source
+
+December 7th, 2021
+
+Achay
+- **Where you're at:**
+   - Started wireframe for website, reviewing JS material
+
+- **Roadblocks:**
+    - JS-still not very comfortable with it
+
+- **Going forward:** 
+    - complete wireframe and push it onto Github, start LWCOSS trail
+
+***
+
+Adrian
+- **Where you're at:**
+    - Finished wireframe and placeholder data for home page
+
+- **Roadblocks:**
+    - Using LWC's for the first time
+
+- **Going forward:**
+    - Plan the other pages of the website out
+    - Implement Lightning Web Components into the website
+
+***
+
+Anna
+- **Where you're at:**
+   - Continueing the LWC Trail
+
+- **Roadblocks:**
+    - Not sure if my idea of a website is feasible for LWC or if it is too ambitious since I am not exactly sure what is do able or not. The playground interface seems confusing.
+
+- **Going forward:**
+    - Figuring out all the details so I can begin programming Project0
+ 
+
+***
+
+Clifford
+- **Where you're at:**
+    - Progressing on the Trailhead for LWC OSS and creating a paper-prototype for the website wireframe
+
+- **Roadblocks:**
+    - Possibly choosing a business idea with a wider scope/more generic concept to make finding website references and templates simpler
+
+- **Going forward:**
+    - Finish the LWC OSS trailhead and complete the website wireframe.
+
+***
+
+Israel
+- **Where you're at:**
+    - Started handwritten wireframe for website. Kaban cards for my project are completed. Completed Github trailhead. Continued reviewing Javascript material.
+
+- **Roadblocks:**
+    - Github and Javascript.
+
+- **Going forward:**
+    - Practice Github and Javascript. Continue working on project. 
+
+
+***
+
+Jeffrey
+- **Where you're at:**
+    - Learning about Lightning Web Components
+
+- **Roadblocks:**
+    - Waiting to wireframe a website until I've learned LWC so I know what's feasible and what isn't
+
+- **Going forward:**
+    - Work on project 0 as I gain the knowledge to do it well
+
+
+***
+
