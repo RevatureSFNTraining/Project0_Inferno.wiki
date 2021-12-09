@@ -12,7 +12,7 @@
 
 ***
 
-## Adrian
+### Adrian
 - **Where you're at:**
     - setting up github, reading through study guide 1
 
@@ -24,7 +24,7 @@
 
 ***
 
-## Anna
+### Anna
 - **Where you're at:**
    - Completed notes on the SDLC
 
@@ -38,7 +38,7 @@
 
 ***
 
-## Clifford
+### Clifford
 - **Where you're at:**
     - Reviewing notes on the SDLC and specifically the function of Kanban Boards
 
@@ -50,7 +50,7 @@
 
 ***
 
-## Israel
+### Israel
 - **Where you're at:**
     - Continue studying SDLC Concepts.
 
@@ -62,7 +62,7 @@
 
 ***
 
-## Jeffrey
+### Jeffrey
 - **Where you're at:**
     - Reviewing notes as we get them, filling out ADP documents when I have time.
 
@@ -78,7 +78,7 @@
 
 # December 8th, 2021
 
-## Achay
+### Achay
 - **Where you're at:**
    - working on JS, starting wireframe for project 0
 
@@ -91,7 +91,7 @@
 
 ***
 
-## Adrian
+### Adrian
 - **Where you're at:**
     - Brainstorm ideas for a business to use for project 0
 
@@ -103,7 +103,7 @@
 
 ***
 
-## Anna
+### Anna
 - **Where you're at:**
    - Figuring out what business to model project 0 after
 
@@ -116,7 +116,7 @@
 
 ***
 
-## Clifford
+### Clifford
 - **Where you're at:**
     - Looking over website Wireframes and beginning initial designs for Project 0
 
@@ -128,7 +128,7 @@
 
 ***
 
-## Israel
+### Israel
 - **Where you're at:**
     - Continuing to review Week 1 material.
 
@@ -140,7 +140,7 @@
 
 ***
 
-## Jeffrey
+### Jeffrey
 - **Where you're at:**
     - Beginning work on Project 0 Part 1
     - Working with javascript
@@ -157,7 +157,7 @@
 
 # December 9th, 2021
 
-## Achay
+### Achay
 - **Where you're at:**
    - Started wireframe for website, reviewing JS material
 
@@ -169,7 +169,7 @@
 
 ***
 
-## Adrian
+### Adrian
 - **Where you're at:**
     - Finished wireframe and placeholder data for home page
 
@@ -182,7 +182,7 @@
 
 ***
 
-## Anna
+### Anna
 - **Where you're at:**
    - Continueing the LWC Trail
 
@@ -195,7 +195,7 @@
 
 ***
 
-## Clifford
+### Clifford
 - **Where you're at:**
     - Progressing on the Trailhead for LWC OSS and creating a paper-prototype for the website wireframe
 
@@ -207,7 +207,7 @@
 
 ***
 
-## Israel
+### Israel
 - **Where you're at:**
     - Started handwritten wireframe for website. Kaban cards for my project are completed. Completed Github trailhead. Continued reviewing Javascript material.
 
@@ -220,7 +220,7 @@
 
 ***
 
-## Jeffrey
+### Jeffrey
 - **Where you're at:**
     - Learning about Lightning Web Components
 
