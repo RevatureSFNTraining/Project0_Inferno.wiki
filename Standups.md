@@ -233,3 +233,82 @@
 
 ***
 
+
+# December 10th, 2021
+
+### Achay
+- **Where you're at:**
+   - Finished wireframe, still need to push to Github; learning LWCOSS (working on projects in trailhead)
+
+- **Roadblocks:**
+    - JS-still not very comfortable with it
+
+- **Going forward:** 
+    - complete JS modules on trailhead and work on projects; start building project 0 website using LWCOSS; review week's notes to prep for exam and QC
+
+***
+
+### Adrian
+- **Where you're at:**
+    - Learned how to start implementing Lightning Web Components 
+
+- **Roadblocks:**
+    - Current homepage wouldnt be compatible with the way LWC works
+
+- **Going forward:**
+    - Create an LWC app and reconfigure my current work to display correctly
+
+***
+
+### Anna
+- **Where you're at:**
+   - Reviewing the Challenges from yesterday
+   - Continue to familiarize myself with LWC OSS 
+
+- **Roadblocks:**
+    - Have to remake my Wireframe to make it simpler. Going to stick with the same business idea though.
+
+- **Going forward:**
+    - Finishing revised Wireframe and getting started with Project0
+    - Preparing for Monday QC by reviewing this week's study guide
+
+***
+
+### Clifford
+- **Where you're at:**
+    - Finished the LWC OSS trailhead, found solid reference for the website wireframe
+
+- **Roadblocks:**
+    - Issue with Node only working in cmd and not VScode
+
+- **Going forward:**
+    - Upload website wireframe to the Github and begin creating the skeleton for the website with LWC
+
+***
+
+### Israel
+- **Where you're at:**
+    - Working on wireframe for website, reviewed week 1 material, completed command line trail head, and watched javascript video lecture.
+
+- **Roadblocks:**
+    - LWC
+
+- **Going forward:**
+    - Completing wireframe, and start html, and css for website. Review week 1 material.  Learn LWC. 
+
+
+***
+
+### Jeffrey
+- **Where you're at:**
+    - Reviewing notes as we get them, filling out ADP documents when I have time.
+
+- **Roadblocks:**
+    - Don't yet have requirements for project 0 to work on.
+
+- **Going forward:**
+    - Continue attending training, work on project 0 when I have more info on it.
+
+
+***
+
