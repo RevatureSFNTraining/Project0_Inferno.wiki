@@ -301,13 +301,13 @@
 
 ### Jeffrey
 - **Where you're at:**
-    - Reviewing notes as we get them, filling out ADP documents when I have time.
+    - Learned about Lightning Web Components, ready to work on project 0 now when I have time
 
 - **Roadblocks:**
-    - Don't yet have requirements for project 0 to work on.
+    - Will need to stop to reference materials often while working, since I'm not super familiar with everything yet
 
 - **Going forward:**
-    - Continue attending training, work on project 0 when I have more info on it.
+    - Keep up with curriculum, review for QC, wireframe for project 0. 
 
 
 ***
