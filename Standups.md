@@ -356,7 +356,7 @@
    - Completed my website wireframe and studying for the Monday Evaluations
 
 - **Roadblocks:**
-    -Studying for tests has been taking up the time I'd usually take for the project
+    - Studying for tests has been taking up the time I'd usually take for the project
 
 
 - **Going forward:**
