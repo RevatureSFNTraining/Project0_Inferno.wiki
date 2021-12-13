@@ -184,7 +184,7 @@
 
 ### Anna
 - **Where you're at:**
-   - Continueing the LWC Trail
+   - Continuing the LWC Trail
 
 - **Roadblocks:**
     - Not sure if my idea of a website is feasible for LWC or if it is too ambitious since I am not exactly sure what is do able or not. The playground interface seems confusing.
@@ -312,3 +312,80 @@
 
 ***
 
+# December 13th, 2021
+
+### Achay
+- **Where you're at:**
+   - Reviewed tech and topics covered in Week 1; have a better understanding of LWCOSS and SLDS
+
+- **Roadblocks:**
+    - Work on study habits; not really clear on asynchronous JS
+
+
+- **Going forward:**
+    -  Start building project 0;  Work on Trailhead modules and projects for PD1 cert
+***
+### Adrian
+- **Where you're at:**
+   - Wireframe is done, studying Study Guide 1 for QC
+
+- **Roadblocks:**
+    - Still need to do some more research in Lightning Web Components
+
+
+- **Going forward:**
+    -   Setup app for project 0 and begin building website with placeholder data
+***
+
+### Anna
+- **Where you're at:**
+   - Working on Project0
+
+- **Roadblocks:**
+    - Revise and develop more effective study strategies
+    - Considering revising my 
+
+- **Going forward:**
+    -  Project0
+    -  PD1 Study
+
+***
+
+### Clifford
+- **Where you're at:**
+   - Completed my website wireframe and studying for the Monday Evaluations
+
+- **Roadblocks:**
+    -Studying for tests has been taking up the time I'd usually take for the project
+
+
+- **Going forward:**
+    -  Code up the htmls for Project 0 based on the wireframe
+
+***
+### Israel
+
+- **Where you're at:**
+   - Studied week 1 material and LWC. Completed wireframe. Started HTML and CSS for project 0.
+
+- **Roadblocks:**
+    - LWC (completely lost).
+
+
+- **Going forward:**
+    -  Continue working on project 0. Study LWC  and week 2 material.
+
+***
+
+### Jeffrey
+- **Where you're at:**
+   - Keeping up with curriculum, working on project 0.
+
+- **Roadblocks:**
+    - Will need to stop to reference materials often while working, since I'm not super familiar with everything yet.
+
+
+- **Going forward:**
+    -  Keep up the work on project 0. 
+
+***
