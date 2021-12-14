@@ -389,3 +389,82 @@
     -  Keep up the work on project 0. 
 
 ***
+
+# December 14th, 2021
+
+### Achay
+- **Where you're at:**
+   - Reviewed for QC; working on Home page for project 0
+
+- **Roadblocks:**
+    - LWC, still having issues making components work for project
+
+- **Going forward:**
+    -  Finish phase 1 of project 0; review lecture notes for tomorrow
+
+***
+
+### Adrian
+- **Where you're at:**
+   -  Refactored homepage to work with Lightning Web Components instead of native HTML
+
+- **Roadblocks:**
+    - Research needed on fully understanding conditional elements with LWC
+
+
+- **Going forward:**
+    -  Allow buttons in navbar to conditionally render empty about, gallery, and contact pages
+
+***
+
+### Anna
+- **Where you're at:**
+   - Finishing P0 P1
+
+- **Roadblocks:**
+    - Reviewing JS and HTML due to low performance on quiz.
+
+
+- **Going forward:**
+    -  Hoping to finish P0 P1 by the end of the day and then start work on P0 P2 tomorrow.
+
+***
+
+### Clifford
+- **Where you're at:**
+   - Working on Project 0 and preparing for QC
+
+- **Roadblocks:**
+    - Minor issue with Github commit
+
+
+- **Going forward:**
+    -  Continue work on P0 and studying over material
+
+***
+
+### Israel
+- **Where you're at:**
+   - Working on Project 0, completed LWC trailhead, and continue studying Week 2 material plus PD 1.
+
+- **Roadblocks:**
+    - LWC for project 0 and time management of priorities.
+
+
+- **Going forward:**
+    -  Continue studying Week 2 material and project 0.
+
+***
+
+### Jeffrey
+- **Where you're at:**
+   - Finished wireframe for project 0, studied for QC
+
+- **Roadblocks:**
+    - Will need to stop to reference materials often while working, since I'm not super familiar with everything yet.
+
+
+- **Going forward:**
+    -  Will work on the rest of project 0.
+
+***
