@@ -445,14 +445,13 @@
 
 ### Israel
 - **Where you're at:**
-   - Working on Project 0, completed LWC trailhead, and continue studying Week 2 material plus PD 1.
+   - Uploaded project 0 to github, and studying week 2 material.
 
 - **Roadblocks:**
-    - LWC for project 0 and time management of priorities.
+    - Project 0 incomplete must finish LWC for project. 
 
-
-- **Going forward:**
-    -  Continue studying Week 2 material and project 0.
+- **Going forward**:                                                                                                                                                                                                                                                                       
+    -Complete project 0, and study week 2 material/PD1.
 
 ***
 
@@ -466,5 +465,82 @@
 
 - **Going forward:**
     -  Will work on the rest of project 0.
+
+***
+# December 15th, 2021
+
+### Achay
+- **Where you're at: **
+    - Project 0 phase 1, need to finish remaining specs
+
+- **Roadblocks:**
+  - Figuring out how to get images from local computer to show up on image carousel on home page
+
+- **Going forward:**
+   - complete phase 1 of project 0 and upload onto Github
+   - review Wk 2 notes
+
+***
+
+### Adrian
+
+- **Where you're at:**
+   - Project 0 home page completed, studying topics from Week 1 and Week 2
+
+- **Roadblocks:**
+    - None
+
+- **Going forward:**
+    -  Start studying for PD1
+    - Work on next requirements for Project 0
+
+***
+
+### Anna
+
+- **Where you're at:**
+   - Uploaded Project0. I feel like significant improvements can be made, so I will likely take some time to iron things out.
+
+- **Roadblocks:**
+    - Nothing specific. 
+
+- **Going forward:**
+    -  Project0 p2
+    -  PD1 Study
+
+***
+
+### Clifford
+- **Where you're at:**
+    - Doing some final adjustments to Project 0
+- **Roadblocks:**
+    - A styling issue cropped up from the conditional rendering that was implemented
+- **Going forward:**
+    - Continue studying over material for PD1
+    - Prep for part 2 of P0  
+
+***
+
+### Israel
+- **Where you're at:**
+   - Uploaded project 0 to github, and studying week 2 material.
+
+- **Roadblocks:**
+    - Project 0 incomplete must finish LWC for project. 
+
+- **Going forward:**
+    -  Complete project 0, and study week 2 material/PD1.
+
+***
+
+### Jeffrey
+- **Where you're at:**
+   - Project 0 part 1 is nearly complete, will finish it today
+
+- **Roadblocks:**
+    - None
+
+- **Going forward:**
+    -  Will finish project 0 part 1, and work on PD1 material
 
 ***
