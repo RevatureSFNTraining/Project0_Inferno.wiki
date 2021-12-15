@@ -470,7 +470,7 @@
 # December 15th, 2021
 
 ### Achay
-- **Where you're at: **
+- **Where you're at:**
     - Project 0 phase 1, need to finish remaining specs
 
 - **Roadblocks:**
