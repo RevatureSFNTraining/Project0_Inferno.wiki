@@ -548,7 +548,7 @@
 # December 16th, 2021
 
 ### Achay
-- **Where you're at: **
+- **Where you're at:**
     - Completed phase 1 of project 0
     - Reviewing Wk 2 material
 
@@ -594,14 +594,14 @@
 
 ***
 ### Israel
--**Where you're at:**
+- **Where you're at:**
    - Working on project 0 LWC and ERD, progress is being made. Studying PD1 trailhead and week2 material.
 
 - **Roadblocks:**
     - Project 0 LWC.
 
 - **Going forward**:                                                                                                                                                                                                                                                                       
-    -Complete project 0, and study week 2 material/PD1.
+    - Complete project 0, and study week 2 material/PD1.
 
 ***
 
