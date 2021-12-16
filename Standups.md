@@ -560,8 +560,17 @@
     - Start Trailhead modules to study for PD1 cert
 ***
 ### Adrian
+- **Where you're at:**
+  - Look at ERDs to model mine after
+  - Think about more complex website idea
+  
 
-?
+- **Roadblocks:**
+  - Had an issue with github but I believe I fixed it
+
+- **Going forward:**
+  - Begin studying for PD1 on Trailhead
+  - Review Week 2 material
 
 ***
 
