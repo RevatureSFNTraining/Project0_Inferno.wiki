@@ -544,3 +544,75 @@
     -  Will finish project 0 part 1, and work on PD1 material
 
 ***
+
+# December 16th, 2021
+
+### Achay
+- **Where you're at: **
+    - Completed phase 1 of project 0
+    - Reviewing Wk 2 material
+
+- **Roadblocks:**
+    - None
+
+- **Going forward:**
+    - Taking notes for Wk 2 material
+    - Start Trailhead modules to study for PD1 cert
+***
+### Adrian
+
+?
+
+***
+
+### Anna
+- **Where you're at:**
+  - Reviewing Data Modelling and beginning study for PD1.
+  - Studying for QC/ Monday Assessments
+
+- **Roadblocks:**
+  - Confusion about what we are supposed to be modelling.
+
+- **Going forward:**
+  - Begin ERD.
+
+***
+
+### Clifford
+
+- **Where you're at:**
+  - Looking over ERDs
+  - Paper Prototyping the ERD for P0.2
+
+- **Roadblocks:**
+  - Ensuring that the full breadth of the company is represented by the Data Model
+  - Defining a consistent/workable symbology for the diagram
+
+- **Going forward:**
+  - Finish the ERD mockup and recreate it in a computer file
+  - Work through the trailhead to study for PD1
+
+***
+### Israel
+-**Where you're at:**
+   - Working on project 0 LWC and ERD, progress is being made. Studying PD1 trailhead and week2 material.
+
+- **Roadblocks:**
+    - Project 0 LWC.
+
+- **Going forward**:                                                                                                                                                                                                                                                                       
+    -Complete project 0, and study week 2 material/PD1.
+
+***
+
+### Jeffrey
+- **Where you're at: **
+    - Finished project 0 part 1, studying for PD1
+
+- **Roadblocks:**
+   - Not yet knowledgeable enough to tackle project 0 part 2
+
+- **Going forward:**
+   - Learn curriculum including PD1 certification skills, then do P0 part 2
+
+***
