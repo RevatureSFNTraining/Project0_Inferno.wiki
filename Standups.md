@@ -657,6 +657,16 @@
 
 ### Anna
 
+- **Where you're at:**
+       - Finishing ERD - likely will ask in lab session
+       - Studying for next weeks quizzes and PD1
+
+  - **Roadblocks:**
+      - Understanding which aspects of the ERD could be represented with Custom Objects vs Standard Objects
+
+  - **Going forward:**
+      - Taking first pd1 practice exam this weekend
+
 ***
 
 ### Clifford
