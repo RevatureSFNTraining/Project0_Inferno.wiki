@@ -629,31 +629,31 @@
 # December 17th, 2021
 
 ### Achay
-**Where you're at: **
--reviewing notes for Wk 2
--starting ERD
+ - **Where you're at: **
+    -reviewing notes for Wk 2
+    -starting ERD
 
-**Roadblocks:**
--None
+- **Roadblocks:**
+    -None
 
-**Going forward:**
--taking notes for Wk 2 material
--complete ERD for business
--redeem vouchers for focus on force material
+- **Going forward:**
+    -taking notes for Wk 2 material
+    -complete ERD for business
+    -redeem vouchers for focus on force material
 
 ***
 
 ### Adrian
-**Where you're at: **
--reviewing Week 2 Material
-- Studying for PD1 Test
+- **Where you're at: **
+    -reviewing Week 2 Material
+    - Studying for PD1 Test
 
-**Roadblocks:**
--None
+- **Roadblocks:**
+    -None
 
-**Going forward:**
-- Continue working through PD1 Trailmixes
-- Create an ERD for my data
+- **Going forward:**
+    - Continue working through PD1 Trailmixes
+    - Create an ERD for my data
 
 ### Anna
 
@@ -676,26 +676,26 @@
 
 ### Israel
 
-**Where you're at:**
+- **Where you're at:**
    - Working on project 0 LWC, ERD, Organizational chart, and security. Studying week 2 material and PD1.
 
- **Roadblocks:**
+- **Roadblocks:**
     - Project 0 LWC.
 
-**Going forward**:                                                                                                                                                                                                                                                                       
+- **Going forward**:                                                                                                                                                                                                                                                                       
     -Work on project 0, and study PD1 and week2 material.
 
 ***
 
 ### Jeffrey
 
-**Where you're at: **
--Studying curriculum, working on project 0 part 2. 
+- **Where you're at: **
+    -Studying curriculum, working on project 0 part 2. 
 
-**Roadblocks:**
--None
+- **Roadblocks:**
+    -None
 
-**Going forward:**
--Redeem vouchers, keep up with curriculum, study for PD1 in spare time.
+- **Going forward:**
+    -Redeem vouchers, keep up with curriculum, study for PD1 in spare time.
 
 ***
