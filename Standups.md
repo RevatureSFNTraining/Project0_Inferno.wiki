@@ -625,3 +625,77 @@
    - Learn curriculum including PD1 certification skills, then do P0 part 2
 
 ***
+
+# December 17th, 2021
+
+### Achay
+**Where you're at: **
+-reviewing notes for Wk 2
+-starting ERD
+
+**Roadblocks:**
+-None
+
+**Going forward:**
+-taking notes for Wk 2 material
+-complete ERD for business
+-redeem vouchers for focus on force material
+
+***
+
+### Adrian
+**Where you're at: **
+-reviewing Week 2 Material
+- Studying for PD1 Test
+
+**Roadblocks:**
+-None
+
+**Going forward:**
+- Continue working through PD1 Trailmixes
+- Create an ERD for my data
+
+### Anna
+
+***
+
+### Clifford
+
+- **Where you're at:**
+  - Finished up the ERD
+  - Starting on building out the data model in Schema Builder
+
+- **Roadblocks:**
+  - Understanding which aspects of the ERD could be represented with Custom Objects vs Standard Objects
+
+- **Going forward:**
+  - Finish the Schema Builder model
+  - Study over the week's material and work through Trailheads
+
+***
+
+### Israel
+
+**Where you're at:**
+   - Working on project 0 LWC, ERD, Organizational chart, and security. Studying week 2 material and PD1.
+
+ **Roadblocks:**
+    - Project 0 LWC.
+
+**Going forward**:                                                                                                                                                                                                                                                                       
+    -Work on project 0, and study PD1 and week2 material.
+
+***
+
+### Jeffrey
+
+**Where you're at: **
+-Studying curriculum, working on project 0 part 2. 
+
+**Roadblocks:**
+-None
+
+**Going forward:**
+-Redeem vouchers, keep up with curriculum, study for PD1 in spare time.
+
+***
