@@ -14,6 +14,17 @@
 
 ### Adrian
 
+- **Where you're at:**
+  - Studying Week 2 Study Guide
+  - Going through PD1 trailmix
+
+- **Roadblocks:**
+  - Security and Data Model relationships still confuse me a bit, need to review these topics
+
+- **Going forward:**
+  - Work on ERD
+  - Plan out security rules for users
+
 ### Anna
 
 - **Where you're at:**
