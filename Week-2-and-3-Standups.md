@@ -76,7 +76,15 @@
 
 ### Achay
 
+- **Where you're at:**
+  - Studying for PD1, getting ready to take practice exam
+  - Completing phase 2 of Project 0
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Reviewing notes for data management
 
 ### Adrian
 
