@@ -71,3 +71,75 @@
 
 - **Going forward:**
       - Taking first pd1 practice exam tonight
+
+# December 21st, 2021
+
+### Achay
+
+
+
+### Adrian
+
+- **Where you're at:**
+  - Think about security for Project 0
+  - Reviewing Trailheads on Security and UI
+  - Studying for PD1 Exam
+
+
+- **Roadblocks:**
+  - Knowing when and why to use a certain tool in regards to security or page layouts
+
+- **Going forward:**
+  - Take PD1 Practice Test
+  - Setup relationships from 
+
+### Anna
+
+- **Where you're at:**
+  - Creating Object relationships for P0 and setting security
+
+
+- **Roadblocks:**
+  - Learning how to create relationships between fields on objects and what standard object to use for what
+  - Amount of studying is a bit overwhelming - Assessments, QC + Certification and Christmas
+
+- **Going forward:**
+  - Keep improving time management efficiency and find time for pd1 study
+
+### Clifford
+
+- **Where you're at:**
+  - Going through Trailheads
+  - Creating Role Hierarchy for P0.2
+
+
+- **Roadblocks:**
+  - The breadth of work required to ensure a successful transition from paper planning to Schema Builder and Salesforce implementation
+
+- **Going forward:**
+  - Create the Role Hierarchy in Salesforce
+  - Create the Schema Builder model
+  - Take PD1 Practice Exam
+
+### Israel
+
+- **Where you're at:**
+   - Working on project 0 LWC, security, and UI. Studying week 3 material and PD1.
+
+- **Roadblocks:**
+   - Time for studying PD1.
+
+- **Going forward**:                                                                                                                                                                                                                                                 
+    -Complete project 0, and study PD1 and week 3 material.
+
+### Jeffrey
+
+- **Where you're at:**
+  - Studying for PD1
+  - Completing Project 0 part 2
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Keep up with new curriculum as we get it
