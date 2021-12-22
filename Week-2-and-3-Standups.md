@@ -151,3 +151,106 @@
 
 - **Going forward:**
   - Keep up with new curriculum as we get it
+
+# December 22nd, 2021
+
+### Achay
+
+- **Where you're at:**
+  - Studying for PD1
+  - Completing phase 2 of Project 0
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Reviewing Wk 3 notes
+  - finishing UI and phase 2 of P0
+  - taking PD1 practice exam 
+
+### Adrian
+
+- **Where you're at:**
+  - Study for PD1 Exam
+  - Revised ERD for simplification
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Take practice test for PD1
+  - Review Week 2 and 3 Topics
+
+### Anna
+
+- **Where you're at:**
+  - Studying for PD1 and finishing P0.2
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Preparing for Monday assessments and Christmas 
+
+### Clifford
+
+- **Where you're at:**
+  - Finished Schema Builder Model
+  - Finalizing revisions to Role Hierarchy
+  - Creating User Interface for P0.2
+
+
+- **Roadblocks:**
+  - None so far
+
+- **Going forward:**
+  - Finish Prep for PD1 Practice Exam
+  - Take PD1 Practice Exam
+
+### Israel
+
+- **Where you're at:**
+   - Working on project 0 webpage and UI. Studying week 3 material and PD1.
+
+- **Roadblocks:**
+   - Time for studying PD1 .
+
+- **Going forward**:                                                                                                                                                                                                                                                 
+    -Complete project 0, and study PD1/week 3 material.
+
+### Jeffrey
+
+- **Where you're at:**
+  - Studying for PD1
+  - Completing Project 0 part 2
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Keep up with new curriculum as we get it
+
+# December 23rd, 2021
+
+### Achay
+
+
+
+### Adrian
+
+
+
+### Anna
+
+
+
+### Clifford
+
+
+
+### Israel
+
+
+
+### Jeffrey
+
