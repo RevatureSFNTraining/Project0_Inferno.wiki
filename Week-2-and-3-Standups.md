@@ -234,6 +234,67 @@
 
 ### Achay
 
+- **Where you're at:**
+  - Completing phase 2 of Project 0
+  - Studying Wk3 notes and PD1
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - finishing Wk 3 notes
+  - finishing UI and phase 2 of P0
+  - taking PD1 practice exam 
+
+### Adrian
+
+
+
+### Anna
+
+
+
+### Clifford
+
+- **Where you're at:**
+  - Revising Role Hierarchy again
+  - Prototyping Page Layouts
+
+- **Roadblocks:**
+  - Revising role hierarchy to better display that the company is a subsidiary
+
+- **Going forward:**
+  - Take PD1 Practice Exam
+  - Brush up on study material
+
+### Israel
+
+- **Where you're at:**
+   - Working on project 0 UI. Studying week 3 material and PD1.
+
+- **Roadblocks:**
+   - Time for studying PD1 .
+
+- **Going forward**:                                                                                                                                                                                                                                                 
+    -Complete project 0, and study PD1/week 3 material.
+
+### Jeffrey
+
+- **Where you're at:**
+  - Completing Project 0
+  - Studying Wk3 curriculum and PD1
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - finishing P0
+  - taking PD1 practice exam
+
+# Date
+
+### Achay
+
 
 
 ### Adrian
