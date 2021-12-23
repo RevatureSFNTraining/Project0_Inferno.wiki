@@ -252,7 +252,14 @@
 
 ### Anna
 
+- **Where you're at:**
+  - Adding Permission Sets and refining Security
 
+- **Roadblocks:**
+  - None.
+
+- **Going forward:**
+  - Pd1 study, project 0
 
 ### Clifford
 
