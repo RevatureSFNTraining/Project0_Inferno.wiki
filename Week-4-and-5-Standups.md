@@ -24,7 +24,7 @@
  **Roadblocks:**
    - Time for studying week 3 material and work on project 0.
 
-**Going forward**:                                                                                                                                                                                                                                                 
+**Going forward:**                                                                                                                                                                                                                                                 
     - Complete project 0, and study PD1/week 4 material.
 
 ### Jeffrey
