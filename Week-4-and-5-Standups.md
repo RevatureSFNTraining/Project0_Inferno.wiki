@@ -50,13 +50,13 @@
   - Begin working on Process Automation for P0.3
 
 ### Israel
-**Where you're at:**
+-**Where you're at:**
    - Working on project 0. Studying week 3 material. Took PD1 practice exam.
 
- **Roadblocks:**
+-**Roadblocks:**
    - Time for studying week 3 material and work on project 0.
 
-**Going forward:**                                                                                                                                                                                                                                                 
+-**Going forward:**                                                                                                                                                                                                                                                 
    - Complete project 0, and study PD1/week 4 material.
 
 ### Jeffrey
@@ -69,3 +69,9 @@
 - **Going forward:**
   - Study for PD1 Exam
   - Work on Project 0
+
+
+# December 28, 2021
+
+
+
