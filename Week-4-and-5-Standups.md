@@ -143,6 +143,38 @@
   - Work on Project 0
 
 
+# December 29, 2021
+
+### Achay
+
+
+
+### Adrian
+
+
+
+### Anna
+
+
+
+### Clifford
+
+
+
+### Israel
+-**Where you're at:**
+   - Working on project 0. Studying week 4 material. Submitted 1 on 1 video.
+
+-**Roadblocks:**
+   - Time to study PD1.
+
+-**Going forward:**                                                                                                                                                                                                                                                 
+   - Complete project 0, and study PD1/week 4 material.
+
+
+### Jeffrey
+
+
 # Date
 
 ### Achay
@@ -166,6 +198,7 @@
 
 
 ### Jeffrey
+
 
 
 
