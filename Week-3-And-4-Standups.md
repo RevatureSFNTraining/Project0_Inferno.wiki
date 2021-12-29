@@ -459,8 +459,15 @@
   - prepping for QC and quizzes next week
 
 ### Adrian
+- **Where you're at:**
+  - Working on Project 0
 
+- **Roadblocks:**
+  - None
 
+- **Going forward:**
+  - Study for PD1 Exam
+  - Review weeks material
 
 ### Anna
 - **Where you're at:**
