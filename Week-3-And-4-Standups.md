@@ -446,20 +446,44 @@
 # December 29, 2021
 
 ### Achay
+- **Where you're at:**
+  - working on project 0
+  - going through PD1 study guide
 
+- **Roadblocks:**
+  - None
 
+- **Going forward:**
+  - study for PD1 Exam
+  - work on Project 0
+  - prepping for QC and quizzes next week
 
 ### Adrian
 
 
 
 ### Anna
+- **Where you're at:**
+  - Working on project 0, keeping up with curriculum and taking notes
 
+- **Roadblocks:**
+  - None
 
+- **Going forward:**
+  - Study for PD1 Exam, finish P0P3
+  - Counting the days left in 2021
 
 ### Clifford
+- **Where you're at:**
+  - Still going over Record Types
 
+- **Roadblocks:**
+  - Slight analysis paralysis with UI, broken it into smaller tasks
 
+- **Going forward:**
+  - Create and Assign Page Layouts
+  - Begin designing flows and processes for business
+  - Study material from the week
 
 ### Israel
 -**Where you're at:**
@@ -471,8 +495,16 @@
 -**Going forward:**                                                                                                                                                                                                                                                 
    - Complete project 0, and study PD1/week 4 material.
 
-
 ### Jeffrey
+- **Where you're at:**
+  - Working on project 0, keeping up with curriculum
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Study for PD1 Exam
+  - Work on Project 0
 
 
 # Date
