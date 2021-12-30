@@ -514,14 +514,84 @@
   - Work on Project 0
 
 
+# December 30, 2021
+
+### Achay
+- **Where you're at:**
+  - working on project 0
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - study for PD1 Exam
+  - work on Project 0
+  - prepping for QC and quizzes next week
+
+### Adrian
+- **Where you're at:**
+  - Work on Project 0
+  - Reviewing lecture notes
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Study for PD1 Exam
+  - Prepare for next week's QC
+
+### Anna
+- **Where you're at:**
+  - catching up on notes
+  - working on p0 and creating a sort of process layout of what I want them to do
+
+- **Roadblocks:**
+  - so many new topics + pd1 upcoming 
+
+- **Going forward:**
+  - finish p0 and plan out presentation for it
+
+### Clifford
+- **Where you're at:**
+  - Restructuring aspects of business layouts
+
+- **Roadblocks:**
+  - Misunderstanding of the use of the Account Object
+
+- **Going forward:**
+  - Get through Record Types, UI
+  - Begin designing flows and processes for business
+  - Study material from the week and prepare for PD1
+
+### Israel
+-**Where you're at:**
+   - Working on project 0. Studying week 4 material. 
+
+-**Roadblocks:**
+   - Time to study PD1.
+
+-**Going forward:**                                                                                                                                                                                                                                                 
+   - Complete project 0, and study PD1/week 4 material.
+
+### Jeffrey
+- **Where you're at:**
+  - Working on project 0, keeping up with curriculum
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Study for PD1 Exam
+  - Work on Project 0
+  - Reviewing for QC
+
+
 # Date
 
 ### Achay
 
 
-
 ### Adrian
-
 
 
 ### Anna
