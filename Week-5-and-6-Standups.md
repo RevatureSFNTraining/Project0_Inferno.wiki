@@ -1,6 +1,86 @@
 # Date
 
 ### Achay
+- **Where you're at:**
+  - working on project 0 - fine tuning UI customizations and starting work on process automations 
+
+- **Roadblocks:**
+  - time management; a lot of topics being covered, PD1 is upcoming, project0 deadline is approaching. Having difficulty splitting time to get everything done. 
+
+- **Going forward:**
+  -finish project0
+  -study for PD1
+  -catch up on notes
+  -prep for mega QC
+
+
+### Adrian
+- **Where you're at:**
+  - Finishing up Project 0
+  - Reviewing Week 4 Material
+
+- **Roadblocks:**
+  - Finding time between Project 0 and reviewing topics to study for PD1 test
+
+- **Going forward:**
+  - Study for PD1 Exam
+  - Make sure all requirements are met for Project 0
+
+
+### Anna
+- **Where you're at:**
+   - Finishing Project 0
+   - Reviewing all the last 3 weeks topics
+
+- **Roadblocks:**
+   - amount of information needed to be studied
+
+- **Going forward**:
+-  Complete project 0, set up the presentation and study for PD1/QC.
+
+
+### Clifford
+- **Where you're at:**
+  - Wrapping P0.3
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Finish Automation Process and make recording for P0.
+  - Study material from the week to continue preparation for QC
+
+
+### Israel
+-**Where you're at:**
+   - Working on project 0 recordings and power point. Studying Week 4 material.
+
+-**Roadblocks:**
+   - Time for studying PD1 .
+
+-**Going forward**:                                                                                                                                                                                                                                                 
+    -Complete project 0, and study PD1/week 5 material.
+
+
+### Jeffrey
+- **Where you're at:**
+  - Working on project 0
+  - Studying for PD1 Exam
+
+
+- **Roadblocks:**
+  - Time Management
+
+- **Going forward:**
+  - Study for PD1 Exam
+  - Work on Project 0
+
+
+
+
+# Date
+
+### Achay
 
 
 
@@ -21,9 +101,5 @@
 
 
 ### Jeffrey
-
-
-
-
 
 
