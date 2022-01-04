@@ -1,4 +1,4 @@
-# Date
+# January 3rd, 2022
 
 ### Achay
 - **Where you're at:**
@@ -74,6 +74,68 @@
 - **Going forward:**
   - Study for PD1 Exam
   - Work on Project 0
+
+
+
+
+# January 4th, 2022
+
+### Achay
+
+
+
+### Adrian
+- **Where you're at:**
+  - Finish work on Project 0
+
+- **Roadblocks:**
+  - Havent been able to dive into PD1 studying enough
+
+- **Going forward:**
+  - Complete implementation of service/sales cloud
+  - Create slideshow and recording for project 0
+  - Plan for time to take second PD1 practice exam  
+
+
+### Anna
+
+
+
+### Clifford
+- **Where you're at:**
+  - Finishing Automation process
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Complete Service Cloud integration and make recording for P0.
+  - Study material from the week to continue preparation for QC
+  - Take another Practice Exam for PD1
+
+
+### Israel
+-**Where you're at:**
+   - Working on project 0 recordings and part 3.
+
+-**Roadblocks:**
+   - No time for studying PD1 or this weeks material.
+
+-**Going forward**: 
+   - Complete project 0, and study PD1/week 5 material. 
+
+
+### Jeffrey
+- **Where you're at:**
+  - Working on project 0
+
+
+- **Roadblocks:**
+  - Time Management
+
+- **Going forward:**
+  - Finish Project 0
+
 
 
 
