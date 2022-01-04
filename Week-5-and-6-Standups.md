@@ -98,7 +98,14 @@
 
 
 ### Anna
+- **Where you're at:**
+  - Finishing P0 and prepping presentation
 
+- **Roadblocks:**
+  - Getting P0 clean and presentable
+
+- **Going forward:**
+  - Second Pd1 practice exam and finishing P0 process automation implementation 
 
 
 ### Clifford
