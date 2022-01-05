@@ -166,7 +166,14 @@
 
 
 ### Anna
+- **Where you're at:**
+  - pd1 study
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - pd1 study
 
 
 ### Clifford
