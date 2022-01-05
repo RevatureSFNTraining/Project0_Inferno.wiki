@@ -147,6 +147,63 @@
 
 
 
+# January 5th, 2022
+
+### Achay
+
+
+
+### Adrian
+- **Where you're at:**
+  - Record Technical Video for Project 0
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Review all material for QC next week
+  - Study for PD1 and take second practice test
+
+
+### Anna
+
+
+
+### Clifford
+- **Where you're at:**
+  - Complete Project 0 Recording
+
+- **Roadblocks:**
+  - Final Crunch Preparing for Presentations
+
+- **Going forward:**
+  - Study material from the week to continue preparation for QC
+  - Take another Practice Exam for PD1
+
+
+### Israel
+-**Where you're at:**
+   - Completed project 0 and studying this week's material and PD1.
+
+-**Roadblocks:**
+   - None
+
+-**Going forward**:                                                                                                                                                                                                                                                 
+    - Study PD1/week 5 material.
+
+
+### Jeffrey
+- **Where you're at:**
+  - Finished project 0, present it
+
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Study PD1, schedule 2nd practice exam attempt
+
+
 # Date
 
 ### Achay
