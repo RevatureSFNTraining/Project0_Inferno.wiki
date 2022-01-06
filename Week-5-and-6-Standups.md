@@ -211,6 +211,70 @@
   - Study PD1, schedule 2nd practice exam attempt
 
 
+# January 6th, 2022
+
+### Achay
+
+
+
+### Adrian
+-**Where you're at:**
+   - Studying last three weeks of material
+
+-**Roadblocks:**
+   - None
+
+-**Going forward**:                        
+    - Study for PD1
+    - Prepare for next week's QC
+
+
+### Anna
+- **Where you're at:**
+  - pd1 study
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - pd1 study
+
+
+### Clifford
+- **Where you're at:**
+  - Studying LWC on platform
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Continue Studying Material for the week
+  - Study in prep for PD1
+  - Prep for QC
+
+
+### Israel
+-**Where you're at:**
+   - Studying this week's material and PD1.
+
+-**Roadblocks:**
+   - None
+
+-**Going forward**:                                                                                                                                                                                                                                                 
+    - Study PD1/week 5 material.
+
+
+### Jeffrey
+- **Where you're at:**
+  - Studying for PD1
+
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Study PD1, take 2nd practice attempt and schedule real attempt, review for The Big QC
+
 # Date
 
 ### Achay
@@ -234,5 +298,6 @@
 
 
 ### Jeffrey
+
 
 
