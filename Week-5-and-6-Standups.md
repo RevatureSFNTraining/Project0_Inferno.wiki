@@ -275,6 +275,81 @@
 - **Going forward:**
   - Study PD1, take 2nd practice attempt and schedule real attempt, review for The Big QC
 
+# January 7th, 2022
+
+### Achay
+-**Where you're at:**
+   - finishing proj0
+   - catching up on week's material
+
+-**Roadblocks:**
+   - Was out with the flu and couldn't work on anything; need to quickly catch up and prep for next week's QC and PD1
+
+-**Going forward**:                                                                               
+   - finish, submit, and present proj0
+   - catch up on Week 5 material and notes
+   - study for QC
+   - PD1 prep
+
+
+### Adrian
+-**Where you're at:**
+   - Review notes for next QC
+
+-**Roadblocks:**
+   - None
+
+-**Going forward:**
+   - Take second PD1 practice test
+   - Schedule and study for first PD1 attempt
+
+
+### Anna
+- **Where you're at:**
+  - pd1 and QC study
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - pd1 study
+
+
+### Clifford
+- **Where you're at:**
+  - Studying LWC on platform
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Review material from the week
+  - Take 2nd practice attempt of PD1
+  - Prep for QC
+
+
+### Israel
+-**Where you're at:**
+   - Studying this week's material and PD1.
+
+-**Roadblocks:**
+   - None
+
+-**Going forward**:                                                                                                                                                                                                                                                 
+    - Study PD1/week 5 material.
+
+
+### Jeffrey
+- **Where you're at:**
+  - Studying for PD1 and QC
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Study PD1
+
+
 # Date
 
 ### Achay
