@@ -1,0 +1,160 @@
+# January 10th, 2022
+
+### Achay
+-**Where you're at:**
+   - making proj0 presentation and recording
+   - studying for PD1
+
+-**Roadblocks:**
+   - Still catching up from being sick; trying to prioritize my time effectively to make sure everything gets done
+
+-**Going forward**:                                                                            
+   - finish proj0
+   - study for PD1
+   - prep for QC
+
+
+### Adrian
+- **Where you're at:**
+  - Study for PD1 + QC
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Plan to take 2nd PD1 practice test and retake 1st PD1 practice test before Sunday
+
+
+### Clifford
+- **Where you're at:**
+  - Studying for PD1
+  - Reviewing for QC
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Go through Trailheads on weaker subjects
+  - Review material from the week
+
+
+### Israel
+-**Where you're at:**
+   - Studying for PD1 and week 5 material. Planning for P1.
+
+-**Roadblocks:**
+   - None
+
+-**Going forward**:                                                                                                                                                                                                                                                 
+    - Study PD1/week 6. Prepare for QC. Start with P1.
+
+
+### Jeffrey
+- **Where you're at:**
+  - Studying for PD1
+  - Making a plan for P1
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Study PD1, retain old lecture info for QC, and start P1
+
+
+
+# January 11th, 2022
+
+
+### Achay
+
+
+
+### Adrian
+
+
+
+### Clifford
+
+
+
+### Israel
+
+
+
+### Jeffrey
+
+
+
+# January 12th, 2022
+
+
+
+### Achay
+
+
+
+### Adrian
+
+
+
+### Clifford
+
+
+
+### Israel
+
+
+
+### Jeffrey
+
+
+
+
+# January 13th, 2022
+
+
+
+### Achay
+
+
+
+### Adrian
+
+
+
+### Clifford
+
+
+
+### Israel
+
+
+
+### Jeffrey
+
+
+
+# January 14th, 2022
+
+
+
+### Achay
+
+
+
+### Adrian
+
+
+
+### Clifford
+
+
+
+### Israel
+
+
+
+### Jeffrey
+
+
+
