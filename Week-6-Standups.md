@@ -1,14 +1,14 @@
 # January 10th, 2022
 
 ### Achay
--**Where you're at:**
+- **Where you're at:**
    - making proj0 presentation and recording
    - studying for PD1
 
--**Roadblocks:**
+- **Roadblocks:**
    - Still catching up from being sick; trying to prioritize my time effectively to make sure everything gets done
 
--**Going forward**:                                                                            
+- **Going forward**:                                                                            
    - finish proj0
    - study for PD1
    - prep for QC
