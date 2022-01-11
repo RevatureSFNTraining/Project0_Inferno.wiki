@@ -98,7 +98,14 @@
 
 
 ### Israel
+-**Where you're at:**
+   - Studying for PD1, week 6 material, and QC. Planning for P1.
 
+-**Roadblocks:**
+   - None
+
+-**Going forward**:                                                                                                                                                                                                                                                 
+    - Study PD1/week 6.  Start with P1.
 
 
 ### Jeffrey
