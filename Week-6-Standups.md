@@ -102,6 +102,16 @@
 
 
 ### Jeffrey
+- **Where you're at:**
+  - Studying for PD1
+  - Making a plan for P1
+  - QC
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Study PD1 and start P1
 
 
 
