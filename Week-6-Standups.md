@@ -39,13 +39,13 @@
 
 
 ### Israel
--**Where you're at:**
+- **Where you're at:**
    - Studying for PD1 and week 5 material. Planning for P1.
 
--**Roadblocks:**
+- **Roadblocks:**
    - None
 
--**Going forward**:                                                                                                                                                                                                                                                 
+- **Going forward**:                                                                                                                                                                                                                                                 
     - Study PD1/week 6. Prepare for QC. Start with P1.
 
 
