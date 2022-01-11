@@ -66,7 +66,18 @@
 
 
 ### Achay
+- **Where you're at:**
+  - studying for PD1
+  - submitting Proj0 recording and presenting 
 
+- **Roadblocks:**
+  - still catching up from last week; should be caught up by EOD
+
+- **Going forward:**
+  - complete Proj0
+  - studying for PD1
+  - reviewing this week's material
+  - planning for Proj 1
 
 
 ### Adrian
@@ -74,7 +85,16 @@
 
 
 ### Clifford
+- **Where you're at:**
+  - Studying for PD1
+  - Planning for P1
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Practice Trailheads
+  - Take another Practice Attempt at PD1
 
 
 ### Israel
